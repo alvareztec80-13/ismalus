@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Red y Laboratorios · Ismalu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="logo">
+      <img src="assets/logo.png" alt="Ismalu Distribuidora Farmacéutica" class="logo-img">
+    </a>
+    <div class="nav-links">
+      <a href="index.html#nosotros">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="productos.html">Productos</a>
+      <a href="red-laboratorios.html" class="active">Red y laboratorios</a>
+      <a href="registro.html">Registro</a>
+    </div>
+    <div class="nav-cta">
+      <a href="index.html#contacto" class="btn btn-primary">Solicitar cotización</a>
+      <button class="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Inicio</a> · Red y laboratorios</div>
+    <span class="eyebrow on-dark">Alianzas y cobertura</span>
+    <h1>Una red construida con laboratorios y socios logísticos de confianza</h1>
+    <p>Trabajamos con proveedores validados y una operación regional propia para que la disponibilidad de tu farmacia no dependa de un solo eslabón.</p>
+  </div>
+</section>
+
+<section class="coverage" id="cobertura">
+  <div class="wrap coverage-grid">
+    <div data-reveal>
+      <span class="eyebrow on-dark">Cobertura logística</span>
+      <h2>Entregamos en cualquier parte del país</h2>
+      <p class="lede">Desde nuestro centro de distribución en la Ciudad de México coordinamos rutas regionales con seguimiento activo, para llegar a farmacias, hospitales y laboratorios en todo el territorio nacional.</p>
+      <div class="coverage-stats">
+        <div><span class="n">32</span><span class="l">Estados con cobertura</span></div>
+        <div><span class="n">24–72h</span><span class="l">Tiempo de entrega foránea</span></div>
+        <div><span class="n">100%</span><span class="l">Rutas con seguimiento activo</span></div>
+      </div>
+      <div class="region-strip">
+        <span class="region-pill"><span class="dot"></span>Norte</span>
+        <span class="region-pill"><span class="dot"></span>Noreste</span>
+        <span class="region-pill"><span class="dot"></span>Bajío / Occidente</span>
+        <span class="region-pill"><span class="dot"></span>Sur</span>
+        <span class="region-pill"><span class="dot"></span>Sureste</span>
+      </div>
+    </div>
+
+    <div class="coverage-map" data-reveal>
+      <svg viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Red de distribución nacional con rutas animadas desde el centro de distribución hacia cinco regiones del país">
+        <line class="route-line" x1="450" y1="230" x2="450" y2="60"/>
+        <line class="route-line" x1="450" y1="230" x2="620" y2="172"/>
+        <line class="route-line" x1="450" y1="230" x2="558" y2="378"/>
+        <line class="route-line" x1="450" y1="230" x2="342" y2="378"/>
+        <line class="route-line" x1="450" y1="230" x2="280" y2="172"/>
+
+        <circle class="motion-dot" r="4">
+          <animateMotion dur="2.6s" repeatCount="indefinite" path="M450,230 L450,60"/>
+        </circle>
+        <circle class="motion-dot" r="4">
+          <animateMotion dur="3.1s" begin="0.4s" repeatCount="indefinite" path="M450,230 L620,172"/>
+        </circle>
+        <circle class="motion-dot" r="4">
+          <animateMotion dur="3.6s" begin="0.8s" repeatCount="indefinite" path="M450,230 L558,378"/>
+        </circle>
+        <circle class="motion-dot" r="4">
+          <animateMotion dur="3.4s" begin="1.2s" repeatCount="indefinite" path="M450,230 L342,378"/>
+        </circle>
+        <circle class="motion-dot" r="4">
+          <animateMotion dur="2.9s" begin="1.6s" repeatCount="indefinite" path="M450,230 L280,172"/>
+        </circle>
+
+        <circle class="hub-ring" cx="450" cy="230" r="46"/>
+        <circle class="hub-core" cx="450" cy="230" r="30"/>
+        <text x="450" y="226" text-anchor="middle" class="hub-label" font-weight="700">HUB</text>
+        <text x="450" y="241" text-anchor="middle" class="hub-label">CDMX</text>
+
+        <g>
+          <circle class="node-ring" cx="450" cy="60" r="20" style="animation-delay:0s"/>
+          <circle class="node-core" cx="450" cy="60" r="13"/>
+          <text x="450" y="32" text-anchor="middle" class="node-label">Norte</text>
+          <text x="450" y="46" text-anchor="middle" class="node-sub">24–48H</text>
+        </g>
+        <g>
+          <circle class="node-ring" cx="620" cy="172" r="20" style="animation-delay:0.4s"/>
+          <circle class="node-core" cx="620" cy="172" r="13"/>
+          <text x="655" y="168" text-anchor="start" class="node-label">Noreste</text>
+          <text x="655" y="182" text-anchor="start" class="node-sub">24–48H</text>
+        </g>
+        <g>
+          <circle class="node-ring" cx="558" cy="378" r="20" style="animation-delay:0.8s"/>
+          <circle class="node-core" cx="558" cy="378" r="13"/>
+          <text x="558" y="412" text-anchor="middle" class="node-label">Sureste</text>
+          <text x="558" y="426" text-anchor="middle" class="node-sub">48–72H</text>
+        </g>
+        <g>
+          <circle class="node-ring" cx="342" cy="378" r="20" style="animation-delay:1.2s"/>
+          <circle class="node-core" cx="342" cy="378" r="13"/>
+          <text x="342" y="412" text-anchor="middle" class="node-label">Sur</text>
+          <text x="342" y="426" text-anchor="middle" class="node-sub">48–72H</text>
+        </g>
+        <g>
+          <circle class="node-ring" cx="280" cy="172" r="20" style="animation-delay:1.6s"/>
+          <circle class="node-core" cx="280" cy="172" r="13"/>
+          <text x="245" y="168" text-anchor="end" class="node-label">Bajío / Occ.</text>
+          <text x="245" y="182" text-anchor="end" class="node-sub">24H</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Laboratorios y proveedores</span>
+      <h2>Aliados que respaldan cada entrega</h2>
+      <p>Trabajamos con laboratorios y distribuidores validados sanitariamente, lo que nos permite ofrecer un catálogo amplio sin sacrificar trazabilidad.</p>
+    </div>
+    <div class="lab-grid" data-reveal>
+      <div class="lab-card"><span class="mark">A</span><h4>Laboratorio nacional A</h4><p>OTC y genéricos</p></div>
+      <div class="lab-card"><span class="mark">B</span><h4>Laboratorio nacional B</h4><p>Rx de patente</p></div>
+      <div class="lab-card"><span class="mark">C</span><h4>Laboratorio internacional C</h4><p>Especialidad y biológicos</p></div>
+      <div class="lab-card"><span class="mark">D</span><h4>Proveedor de insumos D</h4><p>Material de curación</p></div>
+      <div class="lab-card"><span class="mark">E</span><h4>Laboratorio nacional E</h4><p>Dermocosmética</p></div>
+      <div class="lab-card"><span class="mark">F</span><h4>Proveedor logístico F</h4><p>Cadena de frío y transporte</p></div>
+    </div>
+    <p style="color:var(--muted); font-size:13.5px; margin-top:20px;">*Nombres de referencia — sustituir por la lista real de laboratorios y proveedores aliados de Ismalu.</p>
+  </div>
+</section>
+
+<section class="services-bg">
+  <div class="wrap">
+    <div class="cta-banner" data-reveal>
+      <div>
+        <span class="eyebrow" style="color:var(--amber);">¿Eres laboratorio o proveedor?</span>
+        <h2 style="margin-top:12px;">Súmate a nuestra red de distribución</h2>
+        <p>Buscamos alianzas con laboratorios y proveedores que quieran ampliar su alcance en el canal privado.</p>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="https://wa.me/525561455848" class="btn btn-primary">Contactar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">
+          <img src="assets/logo.png" alt="Ismalu Distribuidora Farmacéutica" class="logo-img foot-logo-img">
+        </div>
+        <p>Distribución eficiente de medicamentos de patente y genéricos en todo México.</p>
+        <a href="https://wa.me/525561455848" class="wa-btn">(+52) 55 6145 5848</a>
+      </div>
+      <div>
+        <h4>NAVEGACIÓN</h4>
+        <a href="servicios.html">Servicios</a>
+        <a href="productos.html">Productos</a>
+        <a href="registro.html">Registro</a>
+        <a href="red-laboratorios.html">Red y laboratorios</a>
+      </div>
+      <div>
+        <h4>HORARIO</h4>
+        <p>Lunes a viernes<br>09:00 – 19:00 hrs</p>
+        <p>Sábados<br>09:00 – 13:00 hrs</p>
+      </div>
+      <div>
+        <h4>BOLETÍN</h4>
+        <p>Recibe avisos de disponibilidad y novedades del catálogo.</p>
+        <a href="#" style="color:var(--white); font-weight:600;">Suscribirme →</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Ismalu. Todos los derechos reservados.</span>
+      <span>Distribución y logística farmacéutica en México</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const els = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    els.forEach(el => io.observe(el));
+  } else {
+    els.forEach(el => el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>

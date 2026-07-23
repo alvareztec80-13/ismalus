@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro de cliente · Ismalu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="logo">
+      <img src="assets/logo.png" alt="Ismalu Distribuidora Farmacéutica" class="logo-img">
+    </a>
+    <div class="nav-links">
+      <a href="index.html#nosotros">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="productos.html">Productos</a>
+      <a href="red-laboratorios.html">Red y laboratorios</a>
+      <a href="registro.html" class="active">Registro</a>
+    </div>
+    <div class="nav-cta">
+      <a href="index.html#contacto" class="btn btn-primary">Solicitar cotización</a>
+      <button class="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Inicio</a> · Registro</div>
+    <span class="eyebrow on-dark">Alta de cliente</span>
+    <h1>Regístrate y empieza a cotizar en menos de 24 horas</h1>
+    <p>Completa tus datos una sola vez. Validamos tu documentación y te asignamos un ejecutivo de cuenta para tus próximos pedidos.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reg-grid">
+    <div class="reg-info" data-reveal>
+      <span class="eyebrow">Antes de empezar</span>
+      <h2 style="margin-top:14px; font-size:26px;">Lo que necesitamos para darte de alta</h2>
+      <p style="color:var(--muted); font-size:15px; line-height:1.65; margin-top:12px;">El proceso de registro es sencillo y nos permite operar conforme a la normativa sanitaria vigente.</p>
+      <div class="req-list">
+        <div class="req-item">
+          <span class="n">1</span>
+          <div>
+            <h4>Datos del establecimiento</h4>
+            <p>Razón social, RFC y dirección fiscal de tu farmacia, hospital o laboratorio.</p>
+          </div>
+        </div>
+        <div class="req-item">
+          <span class="n">2</span>
+          <div>
+            <h4>Documentación sanitaria</h4>
+            <p>Aviso de funcionamiento y licencia sanitaria vigente, cuando aplique según tu giro.</p>
+          </div>
+        </div>
+        <div class="req-item">
+          <span class="n">3</span>
+          <div>
+            <h4>Contacto de compras</h4>
+            <p>Persona responsable de cotizaciones y pedidos, para coordinar entregas y facturación.</p>
+          </div>
+        </div>
+        <div class="req-item">
+          <span class="n">4</span>
+          <div>
+            <h4>Validación y alta</h4>
+            <p>Revisamos tu información y te confirmamos el alta junto con tu primer catálogo de precios.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card" data-reveal>
+      <h3>Formulario de registro</h3>
+      <p class="sub">Todos los campos son necesarios para procesar tu alta.</p>
+      <form onsubmit="event.preventDefault(); document.getElementById('form-ok').style.display='block'; this.reset();">
+        <div class="f-row">
+          <div class="f-field">
+            <label for="razon">Razón social</label>
+            <input id="razon" type="text" placeholder="Farmacia / hospital / laboratorio" required>
+          </div>
+          <div class="f-field">
+            <label for="rfc">RFC</label>
+            <input id="rfc" type="text" placeholder="XXXX000000XXX" required>
+          </div>
+        </div>
+        <div class="f-row">
+          <div class="f-field">
+            <label for="giro">Tipo de establecimiento</label>
+            <select id="giro" required>
+              <option value="">Selecciona una opción</option>
+              <option>Farmacia independiente</option>
+              <option>Cadena de farmacias</option>
+              <option>Hospital / clínica</option>
+              <option>Laboratorio / distribuidor</option>
+            </select>
+          </div>
+          <div class="f-field">
+            <label for="estado">Estado</label>
+            <input id="estado" type="text" placeholder="Ej. Estado de México" required>
+          </div>
+        </div>
+        <div class="f-row">
+          <div class="f-field">
+            <label for="contacto">Nombre del contacto</label>
+            <input id="contacto" type="text" placeholder="Nombre y apellido" required>
+          </div>
+          <div class="f-field">
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" type="tel" placeholder="55 0000 0000" required>
+          </div>
+        </div>
+        <div class="f-row">
+          <div class="f-field full">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" type="email" placeholder="compras@tufarmacia.com" required>
+          </div>
+        </div>
+        <div class="f-row">
+          <div class="f-field full">
+            <label for="notas">¿Qué productos o categorías te interesan?</label>
+            <textarea id="notas" placeholder="Ej. OTC, genéricos, cadena de frío..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar registro</button>
+        <p class="form-note">Al enviar aceptas que un ejecutivo de Ismalu se ponga en contacto contigo.</p>
+        <p id="form-ok" style="display:none; text-align:center; color:var(--teal); font-weight:600; font-size:13.5px; margin-top:14px;">
+          ¡Listo! Recibimos tu solicitud, te contactaremos en menos de 24 horas hábiles.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">
+          <img src="assets/logo.png" alt="Ismalu Distribuidora Farmacéutica" class="logo-img foot-logo-img">
+        </div>
+        <p>Distribución eficiente de medicamentos de patente y genéricos en todo México.</p>
+        <a href="https://wa.me/525561455848" class="wa-btn">(+52) 55 6145 5848</a>
+      </div>
+      <div>
+        <h4>NAVEGACIÓN</h4>
+        <a href="servicios.html">Servicios</a>
+        <a href="productos.html">Productos</a>
+        <a href="registro.html">Registro</a>
+        <a href="red-laboratorios.html">Red y laboratorios</a>
+      </div>
+      <div>
+        <h4>HORARIO</h4>
+        <p>Lunes a viernes<br>09:00 – 19:00 hrs</p>
+        <p>Sábados<br>09:00 – 13:00 hrs</p>
+      </div>
+      <div>
+        <h4>BOLETÍN</h4>
+        <p>Recibe avisos de disponibilidad y novedades del catálogo.</p>
+        <a href="#" style="color:var(--white); font-weight:600;">Suscribirme →</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Ismalu. Todos los derechos reservados.</span>
+      <span>Distribución y logística farmacéutica en México</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const els = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    els.forEach(el => io.observe(el));
+  } else {
+    els.forEach(el => el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>
